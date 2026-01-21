@@ -1,0 +1,217 @@
+{
+  "info": {
+    "name": "Finance Tracker API",
+    "description": "CRUD Finance Tracking - Go net/http + MariaDB",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Dashboard Page",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/dashboard",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["dashboard"]
+        }
+      }
+    },
+    {
+      "name": "Get Income",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/income",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["income"]
+        }
+      }
+    },
+    {
+      "name": "Get Expense",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/expense",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["expense"]
+        }
+      }
+    },
+    {
+      "name": "Get Summary",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/summary",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["summary"]
+        }
+      }
+    },
+    {
+      "name": "Create Income",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/x-www-form-urlencoded"
+          }
+        ],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            { "key": "title", "value": "Salary", "type": "text" },
+            { "key": "amount", "value": "5000000", "type": "text" }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:8080/income/create",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["income", "create"]
+        }
+      }
+    },
+    {
+      "name": "Create Expense",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/x-www-form-urlencoded"
+          }
+        ],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            { "key": "title", "value": "Food", "type": "text" },
+            { "key": "amount", "value": "150000", "type": "text" }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:8080/expense/create",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["expense", "create"]
+        }
+      }
+    },
+    {
+      "name": "Update Income",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/x-www-form-urlencoded"
+          }
+        ],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            { "key": "id", "value": "1", "type": "text" },
+            { "key": "title", "value": "Updated Salary", "type": "text" },
+            { "key": "amount", "value": "6000000", "type": "text" }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:8080/income/update",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["income", "update"]
+        }
+      }
+    },
+    {
+      "name": "Update Expense",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/x-www-form-urlencoded"
+          }
+        ],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            { "key": "id", "value": "1", "type": "text" },
+            { "key": "title", "value": "Updated Food", "type": "text" },
+            { "key": "amount", "value": "200000", "type": "text" }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:8080/expense/update",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["expense", "update"]
+        }
+      }
+    },
+    {
+      "name": "Delete Income",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/x-www-form-urlencoded"
+          }
+        ],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            { "key": "id", "value": "1", "type": "text" }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:8080/income/delete",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["income", "delete"]
+        }
+      }
+    },
+    {
+      "name": "Delete Expense",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/x-www-form-urlencoded"
+          }
+        ],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            { "key": "id", "value": "1", "type": "text" }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:8080/expense/delete",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["expense", "delete"]
+        }
+      }
+    }
+  ]
+}
